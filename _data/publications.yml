@@ -1,7 +1,7 @@
 main:
 
-  - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
-    authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
+  - title: Inferring intercity economic interaction via graph neural networks
+    authors: <strong>Yonggang Zhou*</strong>, Huizhi Geng* (*Corresponding authors)
     joural|conference_short: HSSC
     conference: Humanities & Social Science Communications <strong>(HSSC)</strong>, 2026.
     pdf: https://arxiv.org/pdf/2306.00988.pdf
