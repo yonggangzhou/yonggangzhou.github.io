@@ -4,12 +4,15 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at ...
+I am Yonggang Zhou, currently as a research assistant in urban planning and computational urban science at Tongji University.
+I also plan to get a PHD in urban science in the future.
 
 ## Research Interests
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
+- **Human mobility:** image recognition, image generation, video captioning
+- **Urban economics:** meta-learning, incremental learning, transfer learning
+- **Travel behavior:** meta-learning, incremental learning, transfer learning
+- **Machine learning:** meta-learning, incremental learning, transfer learning
 
 ## News
 
