@@ -1,20 +1,20 @@
 # Basic Information 
 title: Yonggang Zhou
-position: Master Student in Urban Planning
+position: Master in Urban Planning
 affiliation: Tongji University, Shanghai
 email: zyg799079554@outlook.com
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+#keywords: minimal light
+#description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
+#canonical: https://minimal-light-theme.yliu.me/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
 #google_scholar: https://scholar.google.com/
 #cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/
+github_link: https://github.com/yonggangzhou
 #linkedin: https://www.linkedin.com/
 #twitter: https://twitter.com/
 
