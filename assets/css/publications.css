@@ -81,23 +81,30 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li .teaser { border-radius: 8px; box-shadow: 3px 3px 6px #888; height: 123px; width: 270px; margin-top: 5px; margin-left: 5px; margin-bottom: 5px; object-fit: cover; }
 
-/* Larger publication images with proportional sizing. */
+/* Stack publication images above their descriptions. */
+.publications ol.bibliography li .pub-row {
+  display: block;
+}
 .publications ol.bibliography li .pub-row > .abbr {
-  flex: 0 0 55%;
-  box-sizing: border-box;
-  height: auto;
-}
-.publications .pub-row > .col-sm-9 {
-  flex: 1;
-  min-width: 0;
-}
-.publications ol.bibliography li .teaser {
   width: 100%;
   height: auto;
-  margin-left: 0;
+  box-sizing: border-box;
+  padding: 0 !important;
+  margin-bottom: 16px;
 }
-@media screen and (max-width: 480px) {
-  .publications ol.bibliography li .pub-row > .abbr {
-    width: 100%;
-  }
+.publications ol.bibliography li .pub-row > .col-sm-9 {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 !important;
+}
+.publications ol.bibliography li .teaser {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  object-fit: contain;
+}
+.publications ol.bibliography li {
+  margin-bottom: 28px;
 }
