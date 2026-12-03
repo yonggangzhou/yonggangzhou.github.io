@@ -95,7 +95,7 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
   width: auto;
   max-width: 100%;
   height: auto;
-  max-height: 280px;
+  max-height: 200px;
   margin: 0;
   object-fit: contain;
 }
