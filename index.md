@@ -16,8 +16,8 @@ I also plan to get a PHD in urban science in the future.
 ## News
 
 - **[Mar. 2026]** Our paper about the **GNN in intercity economic interaction** is accepted to **HSSC**.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
+- **[Jul. 2026]** We just finish a paper about **15-minute city in China** with the Senseable city lab (MIT).
+- **[Aug. 2026]** Our paper for emission reduction
 - **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
 
 {% include_relative _includes/publications.md %}
