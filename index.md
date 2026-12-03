@@ -9,9 +9,9 @@ I also plan to get a PHD in urban science in the future.
 
 ## Research Interests
 
-- **Human mobility:** Travel behaviors, On-demand modelling, 
-- **Urban economics:** quantitative spatial economics, agglemeration economcis, city networks
-- **Machine learning:** Graph neural networks, 
+- **Human mobility:** Travel behaviors, On-demand modelling, Behavioral economics
+- **Urban economics:** Quantitative spatial economics, Agglemeration economcis, City networks
+- **Machine learning:** Graph neural networks, LLM for mobility, GeoAI
 
 ## News
 
