@@ -75,8 +75,8 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 .publications ol.bibliography li .teaser { border-radius: 8px; box-shadow: 3px 3px 6px #888; height: 123px; width: 270px; margin-top: 5px; margin-left: 5px; margin-bottom: 5px; object-fit: cover; }
 
 /* Larger publication images with proportional sizing. */
-.publications .pub-row > .abbr {
-  flex: 0 0 40%;
+.publications ol.bibliography li .pub-row > .abbr {
+  flex: 0 0 55%;
   box-sizing: border-box;
   height: auto;
 }
@@ -90,7 +90,7 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
   margin-left: 0;
 }
 @media screen and (max-width: 480px) {
-  .publications .pub-row > .abbr {
+  .publications ol.bibliography li .pub-row > .abbr {
     width: 100%;
   }
 }
