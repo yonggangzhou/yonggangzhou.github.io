@@ -92,9 +92,10 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 }
 .publications ol.bibliography li .teaser {
   display: block;
-  width: 100%;
+  width: auto;
   max-width: 100%;
   height: auto;
+  max-height: 280px;
   margin: 0;
   object-fit: contain;
 }

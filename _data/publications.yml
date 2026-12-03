@@ -6,7 +6,7 @@ main:
     conference: Humanities & Social Science Communications <strong>(HSSC)</strong>, 2026.
     pdf: https://arxiv.org/pdf/2306.00988.pdf
     code: https://github.com/yonggangzhou/GNN_for_intercity_economy
-    image: ./assets/img/hssc.jpg
+    image: ./assets/img/hssc-2.jpg
     notes: Accept 
 
   - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
