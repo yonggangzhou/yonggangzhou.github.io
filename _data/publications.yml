@@ -1,20 +1,50 @@
 main:
 
-  - title: Inferring intercity economic interaction via graph neural networks
+  - title: "Inferring intercity economic interaction via graph neural networks"
     authors: <strong>Yonggang Zhou*</strong>, Huizhi Geng* (*Corresponding authors)
     joural|conference_short: HSSC
     conference: Humanities & Social Science Communications <strong>(HSSC)</strong>, 2026.
-    pdf: https://arxiv.org/pdf/2306.00988.pdf
+    pdf: # https://arxiv.org/pdf/2306.00988.pdf
     code: https://github.com/yonggangzhou/GNN_for_intercity_economy
     image: ./assets/img/hssc-2.jpg
     notes: Accept 
 
-  - title: From “15-minute city” to “poly-local city”: how commuting constrains and redistributes local urban activity in China
-    authors: <strong>Yonggang Zhou</strong>,Longxu Yan*,Junnan Chen,Paolo Santi,Yang Xiao,Yunhan Zheng, Huizhi Geng,De Wang, Shangwu Zhang, Carlo Ratti (*Corresponding authors)
-    conference_short: CVPR
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf:        
-    'https://arxiv.org/pdf/2002.10211.pdf'
-    code: 'https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training'
-    page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    image: ./assets/img/teaser_example.png
+  - title: "From “15-minute city” to “poly-local city”: how commuting constrains and redistributes local urban activity in China"
+    authors: <strong>Yonggang Zhou</strong>, Longxu Yan*, Junnan Chen, Paolo Santi, Yang Xiao, Yunhan Zheng, Huizhi Geng,De Wang, Shangwu Zhang, Carlo Ratti (*Corresponding authors)
+    conference_short: # CVPR
+    conference:  # IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
+    pdf: # 'https://arxiv.org/pdf/2002.10211.pdf'
+    code: # 'https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training'
+    page: # https://class-il.mpi-inf.mpg.de/mnemonics/
+    image: ./assets/img/15-minute.png
+    notes: Working paper
+
+  - title: "	Effective polycentric employment configurations for lower urban commuting emissions"
+    authors: 	Junnan Chen, Yang Hu, Mi Diao, Bindong Sun, Jie Lyu, Yishu Wang ,<strong>Yonggang Zhou</strong>, Jian Li, Xingang Zhou, Shangwu Zhang (*Corresponding authors)
+    conference_short: # CVPR
+    conference:  # IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
+    pdf: # 'https://arxiv.org/pdf/2002.10211.pdf'
+    code: # 'https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training'
+    page: # https://class-il.mpi-inf.mpg.de/mnemonics/
+    image: ./assets/img/polycentricity.png
+    notes: Revision in Nature Cities
+
+  - title: "MTUB: A high-resolution multi-tier urban boundary dataset of China"
+    authors: 	<strong>Yonggang Zhou</strong>, Jiaqi Xu, Siyu Wang, Longxu Yan* (*Corresponding authors)
+    conference_short: # CVPR
+    conference:  # IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
+    pdf: # 'https://arxiv.org/pdf/2002.10211.pdf'
+    code: 'https://github.com/yonggangzhou/MTUB'
+    page: https://github.com/yonggangzhou/MTUB
+    image: ./assets/img/mtub.png
+    notes: Working paper
+
+  - title: "Mobile phone data reveals rural-to-urban commuting patterns across China"
+    authors: 	<strong>Yonggang Zhou</strong> -- project leader
+    conference_short: # CVPR
+    conference:  # IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
+    pdf: # 'https://arxiv.org/pdf/2002.10211.pdf'
+    code: # 'https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training'
+    page: # https://class-il.mpi-inf.mpg.de/mnemonics/
+    image: ./assets/img/rural2urban.png
+    notes: Ongonging project

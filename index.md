@@ -24,4 +24,6 @@ I also plan to get a PHD in urban science in the future.
 
 {% include_relative _includes/publications.md %}
 
+{% comment %}
 {% include_relative _includes/services.md %}
+{% endcomment %}
