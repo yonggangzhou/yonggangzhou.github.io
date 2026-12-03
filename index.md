@@ -15,7 +15,7 @@ I also plan to get a PHD in urban science in the future.
 
 ## News
 
-- **[Mar. 2026]** Our paper about the ***Graph neural network in intercity economic interaction*** is accepted to **Humanities & Social Science Communications** (*HSSC*).
+- **[Mar. 2026]** Our paper about the ***Graph neural network for intercity economic interaction*** is accepted to **Humanities & Social Science Communications** (*HSSC*).
 - **[Jul. 2026]** We just finished a paper about ***15-minute city in China*** collaborated with the Senseable City Lab (MIT).
 - **[Aug. 2026]** We finished a work **Linking 15-minute city & polycentric city structure** with large-scale mobility data.
 - **[Aug. 2026]** Our paper for ***traffic emission reduction in polycentric city*** was in revision in *Nature Cities* .
