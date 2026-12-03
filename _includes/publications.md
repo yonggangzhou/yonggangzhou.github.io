@@ -1,4 +1,4 @@
-<h2 id="publications" style="margin: 2px 0px -15px;">Publications & Projects</h2>
+<h2 id="publications" style="margin: 2px 0px -15px;">Publications & Research Projects</h2>
 
 <div class="publications & projects">
 <ol class="bibliography">
