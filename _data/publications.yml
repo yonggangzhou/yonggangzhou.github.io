@@ -1,7 +1,7 @@
 main:
 
   - title: "Inferring intercity economic interaction via graph neural networks"
-    authors: <strong>Yonggang Zhou*</strong>, Huizhi Geng* (*Corresponding authors)
+    authors: <strong>Yonggang Zhou*</strong>, Huizhi Geng* (<strong>First author</strong>)
     joural|conference_short: HSSC
     conference: Humanities & Social Science Communications <strong>(HSSC)</strong>, 2026.
     pdf: # https://arxiv.org/pdf/2306.00988.pdf
@@ -10,7 +10,7 @@ main:
     notes: Accept 
 
   - title: "From “15-minute city” to “poly-local city”: how commuting constrains and redistributes local urban activity in China"
-    authors: <strong>Yonggang Zhou</strong>, Longxu Yan*, Junnan Chen, Paolo Santi, Yang Xiao, Yunhan Zheng, Huizhi Geng,De Wang, Shangwu Zhang, Carlo Ratti (*Corresponding authors)
+    authors: <strong>Yonggang Zhou</strong>, Longxu Yan*, Junnan Chen, Paolo Santi, Yang Xiao, Yunhan Zheng, Huizhi Geng,De Wang, Shangwu Zhang, Carlo Ratti (<strong>First author</strong>)
     conference_short: # CVPR
     conference:  # IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
     pdf: # 'https://arxiv.org/pdf/2002.10211.pdf'
@@ -20,7 +20,7 @@ main:
     notes: Working paper
 
   - title: "	Effective polycentric employment configurations for lower urban commuting emissions"
-    authors: 	Junnan Chen, Yang Hu, Mi Diao, Bindong Sun, Jie Lyu, Yishu Wang ,<strong>Yonggang Zhou</strong>, Jian Li, Xingang Zhou, Shangwu Zhang (*Corresponding authors)
+    authors: 	Junnan Chen, Yang Hu, Mi Diao, Bindong Sun, Jie Lyu, Yishu Wang ,<strong>Yonggang Zhou</strong>, Jian Li, Xingang Zhou, Shangwu Zhang (<strong>Co-author</strong>)
     conference_short: # CVPR
     conference:  # IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
     pdf: # 'https://arxiv.org/pdf/2002.10211.pdf'
@@ -30,7 +30,7 @@ main:
     notes: Revision in Nature Cities
 
   - title: "MTUB: A high-resolution multi-tier urban boundary dataset of China"
-    authors: 	<strong>Yonggang Zhou</strong>, Jiaqi Xu, Siyu Wang, Longxu Yan* (*Corresponding authors)
+    authors: 	<strong>Yonggang Zhou</strong>, Jiaqi Xu, Siyu Wang, Longxu Yan* (<strong>First author</strong>)
     conference_short: # CVPR
     conference:  # IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
     pdf: # 'https://arxiv.org/pdf/2002.10211.pdf'
